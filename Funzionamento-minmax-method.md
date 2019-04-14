@@ -1,6 +1,6 @@
 **Welcome to the TicTacToe wiki!**
 
-###Funzionamento della funzione _minmax_
+### Funzionamento della funzione _minmax_
 
 Il metodo viene invocato ogni volta che deve eseguire una mossa il computer
 Il metodo prende due parametri in ingresso: il grado di profondità (0 ad ogni chiamata) e il giocatore per il quale si vuole calcolare il risultato ottimo con la _minmax_(PLAYER_X appunto).
