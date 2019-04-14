@@ -22,3 +22,4 @@ L'algoritmo continua la sua esecuzione fintanto che non trova una combinazione d
 
 _Allego, a titolo di esempio, uno screen delle scelte effettuate dall'algoritmo in una particolare situazione_
 
+![Immagine non disponibile](https://github.com/Alepazz/TicTacToe/blob/master/img/SchermataDiEsempio.png)
