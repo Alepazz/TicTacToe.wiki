@@ -1,6 +1,6 @@
 **Welcome to the TicTacToe wiki!**
 
-### ## # Funzionamento della funzione _minmax_
+###Funzionamento della funzione _minmax_
 
 Il metodo viene invocato ogni volta che deve eseguire una mossa il computer
 Il metodo prende due parametri in ingresso: il grado di profondità (0 ad ogni chiamata) e il giocatore per il quale si vuole calcolare il risultato ottimo con la _minmax_(PLAYER_X appunto).
@@ -21,4 +21,4 @@ Il ciclo continua la sua iterazione cercando di ottenere una combinazione di sol
 L'algoritmo continua la sua esecuzione fintanto che non trova una combinazione di mosse che lo porti alla vittoria (ottenimento del valore di ritorno pari a 1) oppure che non lo porti alla sconfitta (ottenimento valore di ritorno pari a 0). Qualora tutte le combinazioni dell'algoritmo portino come risultato -1, l'algoritmo sarà obbligato nella scelta.
 
 _Allego, a titolo di esempio, uno screen delle scelte effettuate dall'algoritmo in una particolare situazione_
-![Screen non disponibile](Macintosh HD⁩ ▸ ⁨Utenti⁩ ▸ ⁨AlessioPazzani⁩ ▸ ⁨eclipse-workspace⁩ ▸ ⁨TicTacToeProject⁩ ▸ ⁨img⁩)
+
