@@ -23,3 +23,11 @@ L'algoritmo continua la sua esecuzione fintanto che non trova una combinazione d
 _Allego, a titolo di esempio, uno screen delle scelte effettuate dall'algoritmo in una particolare situazione_
 
 ![Immagine non disponibile](https://github.com/Alepazz/TicTacToe/blob/master/img/SchermataDiEsempio.png)
+
+Come si evince dallo screen, l'algoritmo segue il seguente ragionamento:
+Sceglie come mossa da eseguire [0, 2]. Dunque prova tutte le combinazioni, proprio a partire dalla sua scelta. Le combinazioni sono solo due:
+1. L'avversario mette la sua pedina su [1, 0] e di conseguenza PLAYER_X mette la pedina su [1, 2] vincendo la partita (valore 1)
+2. L'avversario compie la mossa opposta, e quindi PLAYER_X posiziona la pedina su [1, 0] pareggiando la partita.
+Tra le due soluzioni, la seconda è quella con il valore minimo, perciò viene selezionata.
+A seguire l'algoritmo ripete il ragionamento, ma considerando di mettere la sua pedina prima in posizione [1, 0] ottenendo in entrambe le combinazioni un pareggio, e poi mettendola in [1, 2] ottenendo in questo caso un pareggio o una vittoria.
+La scelta corretta è dunque quella di proseguire posizionando la pedina in [1, 2]
